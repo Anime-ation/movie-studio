@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>ANIME-ATION STUDIOS | If You Were Me</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        /* Hide scrollbar but allow scrolling */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        
+        .glass-morph {
+            background: rgba(19, 19, 19, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        
+        .text-glow:hover {
+            text-shadow: 0 0 15px rgba(182, 196, 255, 0.4);
+        }
+        
+        .char-card-shadow {
+            box-shadow: inset 0 -120px 80px -20px rgba(19, 19, 19, 0.9);
+        }
+
+        .cinematic-overlay {
+            background: radial-gradient(circle at center, transparent 0%, rgba(19, 19, 19, 0.4) 100%),
+                        linear-gradient(to top, #131313 5%, transparent 40%),
+                        linear-gradient(to right, rgba(19,19,19,0.8) 0%, transparent 60%);
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-primary-container": "#e5e8ff",
+                        "tertiary": "#c6c6c7",
+                        "surface-container-highest": "#353535",
+                        "on-primary": "#00277f",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-secondary": "#2f3131",
+                        "background": "#131313",
+                        "on-surface-variant": "#c3c5d9",
+                        "inverse-primary": "#004ee7",
+                        "surface-variant": "#353535",
+                        "inverse-surface": "#e2e2e2",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline-variant": "#434656",
+                        "primary-container": "#0057ff",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-tertiary-container": "#e9e9e9",
+                        "inverse-on-surface": "#303030",
+                        "primary-fixed": "#dce1ff",
+                        "on-primary-fixed-variant": "#003ab2",
+                        "secondary-container": "#464747",
+                        "on-error-container": "#ffdad6",
+                        "surface-bright": "#393939",
+                        "secondary-fixed": "#e3e2e2",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "outline": "#8d90a2",
+                        "on-secondary-container": "#b5b5b5",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "on-tertiary": "#2f3131",
+                        "error-container": "#93000a",
+                        "surface-container-low": "#1b1b1b",
+                        "on-primary-fixed": "#001550",
+                        "tertiary-container": "#676969",
+                        "primary": "#b6c4ff",
+                        "surface-tint": "#b6c4ff",
+                        "secondary": "#c7c6c6",
+                        "on-background": "#e2e2e2",
+                        "error": "#ffb4ab",
+                        "on-error": "#690005",
+                        "surface-container-high": "#2a2a2a",
+                        "surface": "#131313",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-dim": "#131313",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "on-error": "#690005",
+                        "surface-container": "#1f1f1f",
+                        "on-surface": "#e2e2e2"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+    <div class="fixed top-0 left-0 h-0.5 bg-primary-container z-[60] w-1/4"></div>
+    
+    <nav class="fixed top-0 left-0 w-full z-50 bg-[#131313]/60 backdrop-blur-xl no-border bg-gradient-to-b from-[#131313] to-transparent shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+        <div class="flex justify-between items-center w-full px-8 h-20 max-w-screen-2xl mx-auto font-['Inter'] tracking-tight text-[#e2e2e2]">
+            <div class="text-2xl font-black tracking-tighter text-[#e2e2e2]">ANIME-ATION</div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="text-[#c7c6c6] hover:text-[#e2e2e2] transition-colors active:scale-95 duration-200 ease-in-out font-bold uppercase text-sm" href="index.html">Home</a>
+                <a class="text-[#b6c4ff] font-bold border-b-2 border-[#0057ff] pb-1 active:scale-95 duration-200 ease-in-out uppercase text-sm" href="till-death.html">Shows</a>
+                <a class="text-[#c7c6c6] hover:text-[#e2e2e2] transition-colors active:scale-95 duration-200 ease-in-out font-bold uppercase text-sm" href="about-us.html">About Us</a>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="relative group hidden sm:block">
+                    <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-sm">search</span>
+                    <input class="bg-[#1f1f1f]/50 border-none rounded-lg py-2 pl-10 pr-4 text-sm w-48 focus:ring-1 focus:ring-primary/30 transition-all outline-none" placeholder="Search films..." type="text"/>
+                </div>
+                <div class="flex items-center gap-4 text-[#b6c4ff]">
+                    <button class="hover:bg-[#1f1f1f]/50 rounded-lg p-2 transition-all active:scale-95">
+                        <span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+                    </button>
+                    <button class="hover:bg-[#1f1f1f]/50 rounded-lg p-2 transition-all active:scale-95">
+                        <span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="relative h-screen w-full flex items-end overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img alt="If You Were Me Film Backdrop" class="w-full h-full object-cover brightness-[0.5] saturate-[0.95]" src="Characters/Logo.png" style="object-position: center 40%"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+            </div>
+            <div class="relative z-10 w-full max-w-7xl mx-auto px-8 pb-32">
+                <div class="max-w-3xl relative">
+                    <div class="flex items-center gap-4 mb-6">
+                        <span class="label-md uppercase tracking-[0.2em] text-primary font-bold">An Anime-ation Studios Original</span>
+                        <span class="w-12 h-[1px] bg-outline-variant/30"></span>
+                        <span class="label-md uppercase tracking-[0.2em] text-secondary">Drama / Thriller</span>
+                    </div>
+                    <h1 class="text-7xl md:text-9xl font-bold tracking-tighter text-on-surface mb-8 leading-tight drop-shadow-[0_10px_20px_rgba(0,0,0,0.8)]">If You Were Me</h1>
+                    <p class="text-xl md:text-2xl text-secondary font-body leading-relaxed mb-12 max-w-2xl drop-shadow-md">
+                        In a city of millions, two lives collide in a chance encounter that challenges their identities and the very nature of their connection.
+                    </p>
+                    <div class="flex flex-wrap gap-6">
+                        <button class="px-10 py-4 bg-gradient-to-r from-primary to-primary-container text-on-primary-fixed font-bold rounded-md flex items-center gap-3 hover:shadow-[0_0_20px_rgba(182,196,255,0.2)] transition-all active:scale-95">
+                            <span class="material-symbols-outlined fill" data-icon="play_arrow" style='font-variation-settings: "FILL" 1;'>play_arrow</span>
+                            Watch Trailer
+                        </button>
+                        <button class="px-10 py-4 glass-morph border border-outline-variant/15 text-on-surface font-bold rounded-md flex items-center gap-3 hover:bg-surface-container transition-all active:scale-95">
+                            <span class="material-symbols-outlined" data-icon="add">add</span>
+                            Add to List
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-surface-container-low py-32 px-8">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+                <div class="lg:col-span-7">
+                    <h2 class="label-md uppercase tracking-[0.3em] text-primary-fixed-dim mb-12">The Synopsis</h2>
+                    <div class="space-y-8">
+                        <p class="text-3xl font-light text-on-surface leading-snug">
+                            When Damian, a corporate high-flyer, crosses paths with Lisa, a free-spirited artist, on a rainy intersection, a fleeting look sparks a profound identity crisis for both. 
+                        </p>
+                        <p class="text-lg text-secondary leading-relaxed font-body">
+                            "If You Were Me" explores the haunting possibility of living a different life. As their paths continue to intertwine through mysterious circumstances, the line between their separate realities begins to fray. A modern, emotional thriller that questions whether we truly know the people we love, or even ourselves, in a world where everyone is wearing a mask.
+                        </p>
+                    </div>
+                </div>
+                <div class="lg:col-span-4 lg:col-start-9 space-y-12">
+                    <div>
+                        <h3 class="label-sm uppercase tracking-widest text-outline mb-4">Studio</h3>
+                        <p class="text-2xl text-on-surface font-medium">Anime-ation Studios</p>
+                    </div>
+                    <div>
+                        <h3 class="label-sm uppercase tracking-widest text-outline mb-4">Genre</h3>
+                        <p class="text-2xl text-on-surface font-medium">Romantic Drama / Thriller</p>
+                    </div>
+                    <div>
+                        <h3 class="label-sm uppercase tracking-widest text-outline mb-4">Status</h3>
+                        <p class="text-2xl text-on-surface font-medium">Featured Release</p>
+                    </div>
+                    <div class="pt-8 border-t border-outline-variant/15">
+                        <div class="flex gap-4">
+                            <div class="flex flex-col">
+                                <span class="text-4xl font-bold text-primary">9.1</span>
+                                <span class="label-sm text-outline uppercase">IMDb</span>
+                            </div>
+                            <div class="w-[1px] bg-outline-variant/15 mx-4"></div>
+                            <div class="flex flex-col">
+                                <span class="text-4xl font-bold text-primary">97%</span>
+                                <span class="label-sm text-outline uppercase">Tomatoes</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 px-8 overflow-hidden">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex justify-between items-end mb-20">
+                    <div>
+                        <h2 class="label-md uppercase tracking-[0.3em] text-primary-fixed-dim mb-4">The Ensemble</h2>
+                        <h3 class="text-5xl font-bold tracking-tight">MEET THE CAST</h3>
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-surface-container transition-all">
+                            <span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+                        </button>
+                        <button class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center hover:bg-surface-container transition-all text-primary">
+                            <span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                    <div class="group relative aspect-[16/9] overflow-hidden rounded-lg bg-surface-container">
+                        <img alt="Damian" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000" src="Characters/Damion.png" style="object-position: center 15%"/>
+                        <div class="absolute inset-0 char-card-shadow"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-8 md:p-12">
+                            <p class="label-sm uppercase tracking-widest text-primary mb-2">Lead / Damian</p>
+                            <h4 class="text-4xl md:text-5xl font-black text-on-surface">DAMIAN</h4>
+                            <p class="mt-4 text-secondary max-w-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                A successful executive whose rigid world is shattered by a single, unexplainable connection.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="group relative aspect-[16/9] overflow-hidden rounded-lg bg-surface-container">
+                        <img alt="Lisa" class="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000" src="Characters/Lisa.png" style="object-position: center 22%"/>
+                        <div class="absolute inset-0 char-card-shadow"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-8 md:p-12">
+                            <p class="label-sm uppercase tracking-widest text-primary mb-2">Lead / Lisa</p>
+                            <h4 class="text-4xl md:text-5xl font-black text-on-surface">LISA</h4>
+                            <p class="mt-4 text-secondary max-w-md opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                An artist whose perception of reality is far more fluid than she ever dared to admit.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="group relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container">
+                        <img alt="Nancy" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="Characters/Nancy.png"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-8">
+                            <p class="label-xs uppercase tracking-widest text-primary mb-1">Supporting / Nancy</p>
+                            <h4 class="text-2xl font-bold text-on-surface">NANCY</h4>
+                        </div>
+                    </div>
+                    <div class="group relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container">
+                        <img alt="Sam" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="Characters/Square1.jpg"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-8">
+                            <p class="label-xs uppercase tracking-widest text-primary mb-1">Supporting / Sam</p>
+                            <h4 class="text-2xl font-bold text-on-surface">SAM</h4>
+                        </div>
+                    </div>
+                    <div class="group relative aspect-[3/4] overflow-hidden rounded-lg bg-surface-container">
+                        <img alt="Trevor" class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700" src="Characters/Trevor.png"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-90"></div>
+                        <div class="absolute bottom-0 left-0 w-full p-8">
+                            <p class="label-xs uppercase tracking-widest text-primary mb-1">Supporting / Trevor</p>
+                            <h4 class="text-2xl font-bold text-on-surface">TREVOR</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-32 px-8 bg-surface-container-lowest">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col lg:flex-row gap-16 items-center">
+                    <div class="lg:w-1/2">
+                        <h2 class="label-md uppercase tracking-[0.3em] text-primary-fixed-dim mb-8">Atmosphere</h2>
+                        <h3 class="text-6xl font-black mb-12 leading-tight">THE SILENT <br/> ECHOES OF CITY LIFE</h3>
+                        <p class="text-xl text-secondary leading-relaxed mb-8">
+                            Filmed on location across metropolitan hubs, the cinematography captures the cold isolation of modern architecture contrasted with the messy, vibrant warmth of human connection.
+                        </p>
+                        <button class="flex items-center gap-4 text-primary font-bold uppercase tracking-widest text-sm hover:gap-6 transition-all">
+                            Explore Visual Gallery <span class="material-symbols-outlined">trending_flat</span>
+                        </button>
+                    </div>
+                    <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+                        <div class="aspect-square rounded-lg overflow-hidden">
+                            <img alt="City detail 1" class="w-full h-full object-cover" src="Characters/Square1.jpg"/>
+                        </div>
+                        <div class="aspect-square rounded-lg overflow-hidden translate-y-12">
+                            <img alt="City detail 2" class="w-full h-full object-cover" src="Characters/Square2.jpg"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-[#131313] w-full py-16 px-8 mt-auto border-t border-[#434656]/15">
+        <div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-8 font-['Inter'] text-[10px] tracking-[0.1em] uppercase text-[#c7c6c6]">
+            <div class="text-lg font-bold tracking-widest text-[#e2e2e2]">ANIME-ATION STUDIOS</div>
+            <div class="flex gap-8">
+                <a class="hover:text-[#b6c4ff] transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+                <a class="hover:text-[#b6c4ff] transition-colors opacity-80 hover:opacity-100" href="#">Terms</a>
+                <a class="hover:text-[#b6c4ff] transition-colors opacity-80 hover:opacity-100" href="#">Press</a>
+                <a class="hover:text-[#b6c4ff] transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+            </div>
+            <div class="opacity-80">© 2026 ANIME-ATION STUDIOS. ALL RIGHTS RESERVED.</div>
+        </div>
+    </footer>
+</body>
+</html>
